@@ -1,0 +1,1 @@
+* [USE This Slide Deck ](http://borg.csueastbay.edu/~grewe/CS651/Lectures/YouTubeSlides.pptx)to create a slide deck for a presentation about your project. ALSO convert the slide deck to a PDF and turn in this PDF (called Presentation.pdf). Record your team giving the presentation and turn in BOTH the mp4 (Presentation.mp4) and YouTube URL to this video (upload as unlisted)
