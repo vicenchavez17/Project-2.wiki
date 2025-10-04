@@ -3,7 +3,7 @@ PROPOSAL PHASE: your group will need to submit a proposal to Canvas->DiscussionB
 # TODO
 
 ORDER OF CONTENT:
-* App purpose/description
+* App purpose/description (WIP)
 * MockUP Interfaces
 * System Diagram (Vicente WIP)
-* Flow of Control Details (steps in processing w/ technical details - what you are doing/using) (Vicente WIP)
+* Flow of Control Details (steps in processing w/ technical details - what you are doing/using)
