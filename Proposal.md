@@ -5,5 +5,5 @@ PROPOSAL PHASE: your group will need to submit a proposal to Canvas->DiscussionB
 ORDER OF CONTENT:
 * App purpose/description
 * MockUP Interfaces
-* System Diagram
-* Flow of Control Details (steps in processing w/ technical details - what you are doing/using)
+* System Diagram (Vicente WIP)
+* Flow of Control Details (steps in processing w/ technical details - what you are doing/using) (Vicente WIP)
