@@ -60,5 +60,45 @@ Response:
 
 You can then use the url to access the image. 
 
+## Step 3) Use google vision to label image.
+
+We will use google image to label images which will then be used to create a prompt for Nano Banana (Gemini API).
+
+Request: Here is an example call using Node.js
+<img width="360" height="318" alt="image" src="https://github.com/user-attachments/assets/1bbdeb18-79cf-452a-baa7-1e6a624e22f3" />
+
+The features we will be targeting are the following:
+* LABEL_DETECTION => broad item labels (e.g., “t-shirt”, “jacket”, “shoe”).
+* OBJECT_LOCALIZATION / OBJECT_DETECTION => bounding boxes for detected objects.
+* IMAGE_PROPERTIES => dominant colors (RGB + score), great for color-aware prompts.
+* SAFE_SEARCH_DETECTION => detect adult/violence/etc. to protect policy/safety.
+* CROP_HINTS (optional) => recommended crops / best framing for prompt generation.
+* TEXT_DETECTION (optional) => detect brand logos or text on clothing.
+
+Response: Here is an example of what would be returned 
+<img width="672" height="761" alt="image" src="https://github.com/user-attachments/assets/07e72dbd-5a8a-497c-9224-a21a68edd458" />
+
+Note: It is important we deny any responses which are labeled "likely" for safeSearch.
+
+Store and log the response:
+## saved on firestore 
+<img width="676" height="303" alt="image" src="https://github.com/user-attachments/assets/97ca02d8-74bd-4d9c-94e5-a4c67e477a7c" />
+
+## logged request/response
+<img width="385" height="257" alt="image" src="https://github.com/user-attachments/assets/e622bb04-3c94-4434-bba5-0e874796285b" />
+
+## Step 4) Creating prompt for Nano Banana (Gemini API of choice)
+With the labels from vision, we want to then create a prompt like: 
+`Template ID: shirt
+Prompt:
+"Flat-lay photograph of a {color} {pattern} {garment} on a neutral background. Fabric texture: {texture}. View: top-down, centered crop of the garment. Lighting: soft natural light, high detail, fabric folds visible. Camera: 50mm equivalent, shallow depth of field. Style: photorealistic, high fidelity, sharp detail. Avoid: logos, brand text, faces, hands, background clutter. Output: PNG, transparent background if possible. Aspect: square {size}."
+Negative prompt:
+"no logos; no visible brand text; no people; no watermark; not cartoon"`
+
+### The actual request will look like the following: 
+<img width="1240" height="152" alt="image" src="https://github.com/user-attachments/assets/d622879d-386a-44a8-8099-5bf5e78d3738" />
+
+Response: 
+<img width="450" height="179" alt="image" src="https://github.com/user-attachments/assets/83595836-3012-4e2a-95ce-d2b40ceff7ab" />
 
 
