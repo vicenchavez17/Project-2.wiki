@@ -10,11 +10,11 @@ ORDER OF CONTENT:
 
 # Purpose
 
-Allow online shoppers to preview how clothing will look on their photos before purchasing. A single-page web app that provides a realistic “virtual fitting room” experience.
+AI Outfit helps people find fresh clothing ideas using photos they already have. Connect a photo and get curated item suggestions you can save or use for shopping.
 
 #  Description
 
-This web app lets authenticated users upload or import photos of themselves (for example from Google Photos), upload images or links to clothing items, and then visualize the clothing applied to their own image using an image-generation pipeline. Uploaded photos are analyzed (Google Vision) to extract pose, body landmarks, and item labels; those attributes plus the clothing description are fed to the image generation model (Gemini / “Nana Banana”) to produce a realistic, try-on rendering. Users only see and manage their own images and generated outputs through a personal “virtual closet.”
+After signing in the user can connect Google Photos or Pinterest or upload images directly. We run the chosen photo through Google Vision to identify garments, colors, patterns and other style details. Those labels become short prompts for Gemini Nano Banana which generates high quality images of the suggested clothing items themselves. The results are shown side by side with the original photo so the user can compare looks at a glance.
 
 ## Tools/Tech stack
 * Frontend: React
