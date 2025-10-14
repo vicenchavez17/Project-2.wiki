@@ -6,7 +6,7 @@
 
 # Purpose
 
-AI Outfit helps people find fresh clothing ideas using photos they already have. Connect a photo and get curated item suggestions you can save or use for shopping.
+OutFit AI helps people find fresh clothing ideas using photos they already have. Connect a photo and get curated item suggestions you can save or use for shopping.
 
 #  Description
 
