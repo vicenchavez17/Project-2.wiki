@@ -25,11 +25,14 @@ After signing in the user can connect Google Photos or Pinterest or upload image
 <img width="953" height="674" alt="image" src="https://github.com/user-attachments/assets/8db8fdf0-dab0-420e-8928-ddd62a00a694" />
 <img width="947" height="673" alt="image" src="https://github.com/user-attachments/assets/dd56aa81-5c17-42da-8eb8-2adb381a98fe" />
 
+##Upload image from local or Pinterest
+![upload](https://github.com/vicenchavez17/Project-2/blob/main/mockups/Upload%20page.png?raw=true)
+
 ## Choosing image from Pinterest/Google Photos
 <img width="946" height="666" alt="image" src="https://github.com/user-attachments/assets/1ea2b51c-8de0-4e77-8139-0df8289aaddb" />
 
 ## Clothing Recommendation Screen
-<img width="896" height="876" alt="image" src="https://github.com/user-attachments/assets/d84d1532-2e0e-4b44-869d-0837ca2b0739" />
+![recommendation](https://github.com/vicenchavez17/Project-2/blob/main/mockups/Recommender%20Page(2).png?raw=true)
 
 ## Dark Mode
 <img width="944" height="662" alt="image" src="https://github.com/user-attachments/assets/f20ef91c-2b17-4929-b316-9109ef380e5e" />
