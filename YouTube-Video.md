@@ -1,1 +1,6 @@
-* [USE This Slide Deck ](http://borg.csueastbay.edu/~grewe/CS651/Lectures/YouTubeSlides.pptx)to create a slide deck for a presentation about your project. ALSO convert the slide deck to a PDF and turn in this PDF (called Presentation.pdf). Record your team giving the presentation and turn in BOTH the mp4 (Presentation.mp4) and YouTube URL to this video (upload as unlisted)
+[Link to Youtube video](https://www.youtube.com/watch?v=D5wl-cSrmlo)
+
+[Link to Presentation PDF in this GitHub](https://github.com/vicenchavez17/Project-2/blob/main/wiki/Presentation/Presentation.pdf)
+
+[Link to Presentation MP4 in this GitHub](https://github.com/vicenchavez17/Project-2/blob/main/wiki/Presentation/Presentation.mp4)
+(The file is too big to be played in GitHub)
