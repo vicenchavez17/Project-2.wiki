@@ -12,10 +12,15 @@
 ### Images read from twitter feed into gallery.
 ![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/twitter-2.png?raw=true)
 
+### Result after adding image from gallery to find recommended shopping links
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/polo-shirt.png?raw=true) 
+
 ### X/Twitter account used in above screenshots
 [Group Twitter Account](https://x.com/ochoa863751)
 
-* Screenshots of the data stored in "Google Database"
+## Google Database
+### Used in retaining emails and passwords
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/datastore.png?raw=true)
 
 
 * Screenshots showing how the application uses the Google Gemini API and what calls are made and example of returned results
@@ -77,3 +82,25 @@ dominantColors: {
 ```
 
 **Converts**: RGB `(25, 40, 80)` → "Navy Blue" (via NTC library)
+
+## Google Vertex Gemini API
+
+### Visual of Vertex Gemini image generation
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/gemini-red.png?raw=true)
+
+### Image Generation
+**Function**: `generateImage()` - lines 460-547
+
+**API Call**: `aiClient.predict()` with model `imagegeneration@006`
+
+**Prompt Example**:
+```
+"A fashion model wearing a Navy Blue Baseball cap, full body shot, 
+professional photography, white background, 4k"
+```
+
+**Returns**: Base64-encoded PNG image
+
+**Post-processing**: `recolorImage()` adjusts colors to match exact RGB values
+
+---
