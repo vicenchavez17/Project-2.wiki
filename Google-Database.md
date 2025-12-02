@@ -6,9 +6,11 @@ How data is added, updated, removed & queried: When a user registers, we create 
 
 ## Adding data
 ### users
-`await this.store.saveUser(email, { `
-  `fullName, `
-  `username, `
-  `email, `
-  `password: hashedPassword `
-`});`
+<img width="496" height="131" alt="image" src="https://github.com/user-attachments/assets/ab9e3d5f-313c-42f9-9726-666731b20470" />
+
+### Images
+Uploading PNG to cloud storage
+<img width="427" height="76" alt="image" src="https://github.com/user-attachments/assets/c6d2a37a-f255-4461-b229-c6f9f1e0234a" />
+
+Then saving metadata to datastore
+<img width="444" height="95" alt="image" src="https://github.com/user-attachments/assets/75a2009e-641d-4cdb-be2c-9e8a83df9fbc" />
