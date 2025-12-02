@@ -3,3 +3,12 @@ Datastore setup & structure: We use Google Cloud Datastore to store metadata and
 
 # Part 2
 How data is added, updated, removed & queried: When a user registers, we create a `User` entity; when they generate an image, the PNG is uploaded to the bucket and a `UserImages` entry (or its `images` array) is updated inside a Datastore transaction to avoid race conditions. Updates happen mainly by overwriting the `images` array (e.g., after deleting or pruning images). Deletions are handled in two ways: if saving metadata fails we immediately delete the just-uploaded file in the bucket (orphan cleanup), and when loading images we drop entries whose files no longer exist in Storage. Queries include: lookup user by email, fetch a user’s `UserImages` entity, check if each image file exists in the bucket, and generate short-lived signed URLs so the frontend can securely display images.
+
+## Adding data
+### users
+`await this.store.saveUser(email, { `
+  `fullName, `
+  `username, `
+  `email, `
+  `password: hashedPassword `
+`});`
