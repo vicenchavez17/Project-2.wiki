@@ -61,6 +61,9 @@ The main server file that handles all incoming client requests and orchestrates 
 ## History of commits
 ![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/commit-2.png?raw=true)
 ![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/commit-3.png?raw=true)
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/commit-4.png?raw=true)
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/commit-1.png?raw=true)
+![alt](https://github.com/vicenchavez17/Project-2/blob/main/wiki/commit-5.png?raw=true)
 
 ## Board
 We did not use issue board. We would and coordinate via Discord
